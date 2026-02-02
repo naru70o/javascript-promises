@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>promises</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <h1>Todo List (Promises / Demo)</h1>
+
+      <div class="search-section">
+        <h2>Search Todo by ID</h2>
+        <input
+          type="number"
+          id="todoIdInput"
+          placeholder="Enter Todo ID (1-200)"
+          min="1"
+          max="200"
+        />
+        <button id="searchBtn">Search</button>
+        <div id="searchResult"></div>
+      </div>
+    </div>
+    <!-- <div class="loading">Searching...</div> -->
+
+    <!-- 
+    <div class="todo-result">
+        <h3>Todo Found</h3>
+        <p class="todo-title class="completed">Study for exams</p>
+        <p class="todo-info">
+         pending
+        </p>
+      </div>
+    -->
+
+    <!-- <div class="error">Please enter a valid Todo ID between 1 and 200</div> -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
